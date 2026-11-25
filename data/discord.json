@@ -11,7 +11,7 @@
   },
   "1085525451444854804": {
    "name": "link-gold-mine",
-   "lastMessageId": "1546601898977665064"
+   "lastMessageId": "1575099429843632148"
   },
   "1086582190038593637": {
    "name": "to-read",
@@ -27,7 +27,7 @@
   },
   "1088925292099289088": {
    "name": "dev-tooling",
-   "lastMessageId": "1569985121476411512"
+   "lastMessageId": "1575093075896705105"
   },
   "1088931065609080922": {
    "name": "infra-links",
@@ -67,7 +67,7 @@
   },
   "1175798356023463998": {
    "name": "water-cooler",
-   "lastMessageId": "1567958246713720932"
+   "lastMessageId": "1575131097723830332"
   },
   "1175798441201389699": {
    "name": "welcome",
@@ -27379,6 +27379,79 @@
     {
      "url": "https://news.ycombinator.com/item?id=50522980",
      "text": null
+    }
+   ]
+  },
+  {
+   "id": "1575090104412934144",
+   "ch": "1175798356023463998",
+   "ts": "2026-11-25T10:05:44.651000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://live.sentry.io/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1575093075896705105",
+   "ch": "1088925292099289088",
+   "ts": "2026-11-25T10:17:33.108000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://runnersbench.com/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1575097966816141364",
+   "ch": "1085525451444854804",
+   "ts": "2026-11-25T10:36:59.194000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://x.com/1337isnot1337/status/2125235237471080565?a=mrttYGHUw-0B43G3x6A&s=19",
+     "text": null
+    },
+    {
+     "url": "https://twitter.com/1337isnot1337/status/2125235237471080565?a=mrttYGHUw-0B43G3x6A&s=19",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1575099429843632148",
+   "ch": "1085525451444854804",
+   "ts": "2026-11-25T10:42:48.007000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://top500.konsti.xyz/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1575131097723830332",
+   "ch": "1175798356023463998",
+   "ts": "2026-11-25T12:48:38.218000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://youtube.com/shorts/zieFKfWYvB8?si=wf1I2fSHrrMxVjDY",
+     "text": null
+    },
+    {
+     "url": "https://www.youtube.com/shorts/zieFKfWYvB8",
+     "text": "Claude Discovers Two New Planets"
     }
    ]
   }
