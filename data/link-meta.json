@@ -5657,6 +5657,12 @@
   "title": "Everyone is doing 1on1s wrong. I think. | Andreas Klinger",
   "url": "https://klinger.io/posts/1on1s"
  },
+ "klipy.com/gifs/liam-mc-ewan-what": {
+  "error": "FetchError: HTTP 403 from https://klipy.com/gifs/liam-mc-ewan-what",
+  "fetchedAt": "2026-11-26T13:55:56+00:00",
+  "ok": false,
+  "url": "https://klipy.com/gifs/liam-mc-ewan-what"
+ },
  "kokorobot.ca/site/making_a_font.html": {
   "description": null,
   "fetchedAt": "2026-08-29T05:01:46+00:00",
@@ -12982,6 +12988,13 @@
   "ok": true,
   "title": "−11062769241414341239970603495681493737981374532130995 and…",
   "url": "https://x.com/1337isnot1337/status/2125235237471080565?a=mrttYGHUw-0B43G3x6A&s=19"
+ },
+ "x.com/status/2125809711509336342": {
+  "description": "Post by roon (@tszzl)",
+  "fetchedAt": "2026-11-26T13:55:56+00:00",
+  "ok": true,
+  "title": "ven chandrasekaran’s proposal for a quantum theory of vacuum gravity in 4d https://arxiv.org/abs/2611.34924",
+  "url": "https://x.com/tszzl/status/2125809711509336342?a=IQPPGIDpdzItw8v6YQo&s=19"
  },
  "xda-developers.com/89-million-steam-account-details-leak": {
   "description": "We're still not sure how it even happened.",
