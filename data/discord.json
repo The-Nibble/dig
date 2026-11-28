@@ -27,7 +27,7 @@
   },
   "1088925292099289088": {
    "name": "dev-tooling",
-   "lastMessageId": "1575093075896705105"
+   "lastMessageId": "1576079212060737787"
   },
   "1088931065609080922": {
    "name": "infra-links",
@@ -27498,6 +27498,27 @@
     },
     {
      "url": "https://twitter.com/DanHollick/status/2126247678971437136?a=f3e9XYvDdBEcOjao1uM&s=19",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1576079212060737787",
+   "ch": "1088925292099289088",
+   "ts": "2026-11-28T03:36:06.291000+00:00",
+   "author": "aashutosh",
+   "said": "holy fa",
+   "urls": [
+    {
+     "url": "https://unkernel.dev/",
+     "text": null
+    },
+    {
+     "url": "https://x.com/rauchg/status/2126416223592473046?a=-gsfcbt1bjlW80IGYik&s=19",
+     "text": null
+    },
+    {
+     "url": "https://twitter.com/rauchg/status/2126416223592473046?a=-gsfcbt1bjlW80IGYik&s=19",
      "text": null
     }
    ]
