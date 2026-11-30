@@ -210,6 +210,13 @@
   "title": "Artificial Intelligence & Machine Learning Events",
   "url": "https://aiml.events/"
  },
+ "aistudio.google.com/learn/claim-google-ai-plan-credits-in-ai-studio?e=0": {
+  "description": "The fastest path from prompt to production with Gemini.",
+  "fetchedAt": "2026-11-30T15:30:32+00:00",
+  "ok": true,
+  "title": "Google AI Studio",
+  "url": "https://aistudio.google.com/learn/claim-google-ai-plan-credits-in-ai-studio?e=0"
+ },
  "ajeygore.in/content/dear-cto-talk-money-not-tech": {
   "description": "CTOs often struggle to get CEO buy-in because they.",
   "fetchedAt": "2026-08-29T05:01:46+00:00",
@@ -1434,6 +1441,13 @@
   "title": "Stop Arguing, Start Debating",
   "url": "https://www.breakingpoint.tech/p/stop-arguing-start-debating"
  },
+ "bricelab.dev/": {
+  "description": "Art-directed 3D for the web: interactive environments, lit and crafted for the browser. Available for freelance projects.",
+  "fetchedAt": "2026-11-30T15:30:32+00:00",
+  "ok": true,
+  "title": "Brice Deguigne - Interactive 3D Experiences",
+  "url": "https://www.bricelab.dev/"
+ },
  "brutalweb.xyz/": {
   "description": "A curated gallery showcasing websites built in the neo-brutalist design style.",
   "error": "URLError: <urlopen error timed out>",
@@ -1708,6 +1722,13 @@
   "ok": true,
   "title": "Airfoil – Bartosz Ciechanowski",
   "url": "https://ciechanow.ski/airfoil/"
+ },
+ "cirg.org/": {
+  "description": "The CIRG is a group of cryptographers aiming to review and help navigate cryptanalytic advances.",
+  "fetchedAt": "2026-11-30T15:30:32+00:00",
+  "ok": true,
+  "title": "Cryptography Incident Review Group",
+  "url": "https://cirg.org/"
  },
  "cispa.de/en/research/publications/84162-cascading-spy-sheets-exploiting-the-complexity-of-modern-css-for-email-and-browser-fingerprinting": {
   "description": null,
@@ -4995,6 +5016,13 @@
   "ok": true,
   "title": "Heavybit is the leading investor in enterprise infrastructure",
   "url": "https://www.heavybit.com/"
+ },
+ "helixdb.github.io/helix-mono": {
+  "description": "Helix Mono, a monospace typeface by HelixDB. Six weights with italics, free under the SIL Open Font License.",
+  "fetchedAt": "2026-11-30T15:30:32+00:00",
+  "ok": true,
+  "title": "Helix Mono",
+  "url": "https://helixdb.github.io/helix-mono/"
  },
  "hellobonsai.com/rates/freelance": {
   "description": "Visualize freelance hourly rates for the most common freelance design and development skills including graphic design, front-end development, UI design or mobile development.",
@@ -10262,6 +10290,13 @@
   "title": "Videco - Video Hosting & Player for Growing Teams",
   "url": "https://videco.io/"
  },
+ "vimana.live/": {
+  "description": "Live flight radar over Indian skies — every plane is real. Route, ETA, aircraft and punctuality for any flight. Free.",
+  "fetchedAt": "2026-11-30T15:30:32+00:00",
+  "ok": true,
+  "title": "VIMANA · Live Flight Tracker for India",
+  "url": "https://vimana.live/"
+ },
  "vishalvibes.github.io/bookshelf": {
   "description": "Engineering is <3.",
   "fetchedAt": "2026-08-29T05:01:46+00:00",
@@ -13006,6 +13041,13 @@
   "title": "ven chandrasekaran’s proposal for a quantum theory of vacuum gravity in 4d https://arxiv.org/abs/2611.34924",
   "url": "https://x.com/tszzl/status/2125809711509336342?a=IQPPGIDpdzItw8v6YQo&s=19"
  },
+ "x.com/status/2125947141730251005": {
+  "description": "There are rumors that one of the frontier labs cracked 2048-bit RSA, the powerful asymmetric encryption algorithm that secures bank accounts, wallets, password vaults, and pretty much all of modern life. Some believe the rumors are false because the labs haven't published anything. Of course they haven't, because such a thing would be kept secret. When a US lab (or anyone else in the US) makes a d.",
+  "fetchedAt": "2026-11-30T15:30:32+00:00",
+  "ok": true,
+  "title": "There are rumors that one of the frontier labs cracked 2048-bit RSA, the powerful asymmetric encryption…",
+  "url": "https://x.com/franzbruckhoff/status/2125947141730251005?a=c_VXj2CJl97cCMzjGRA&s=46"
+ },
  "x.com/status/2126247678971437136": {
   "description": "If the rumours are true, the next few weeks are going to be interesting. https://x.com/i/article/2126219847239352320.",
   "fetchedAt": "2026-11-27T13:54:15+00:00",
@@ -13019,6 +13061,34 @@
   "ok": true,
   "title": "https://unkernel.dev is absolutely unreal. It runs a full Linux kernal and distro in a browser tab. No…",
   "url": "https://x.com/rauchg/status/2126416223592473046?a=-gsfcbt1bjlW80IGYik&s=19"
+ },
+ "x.com/status/2126693417845768629": {
+  "description": "Rounding up some standout Gemini 4 Neon use cases we’ve spotted 👇 Let us know what you’re cooking with it in the replies!",
+  "fetchedAt": "2026-11-30T15:30:32+00:00",
+  "ok": true,
+  "title": "Rounding up some standout Gemini 4 Neon use cases we’ve spotted 👇 Let us know what you’re cooking with it in…",
+  "url": "https://x.com/GeminiApp/status/2126693417845768629?a=OnKvW2haAJN6i333V3g&s=20"
+ },
+ "x.com/status/2126799518348005883": {
+  "description": "It was cute that Google let a couple little startups make LLMs for a little bit. Even let them feel special for a year or two. Very kind of them.",
+  "fetchedAt": "2026-11-30T15:30:32+00:00",
+  "ok": true,
+  "title": "It was cute that Google let a couple little startups make LLMs for a little bit. Even let them feel special…",
+  "url": "https://x.com/mikepat711/status/2126799518348005883?a=Eh0Cjw3q6vrfqC2Ttrg&s=19"
+ },
+ "x.com/status/2127028513974988812": {
+  "description": "Post by votesa (@votesa)",
+  "fetchedAt": "2026-11-30T15:30:32+00:00",
+  "ok": true,
+  "title": "how cooked is your plan to get rich?",
+  "url": "https://x.com/votesa/status/2127028513974988812?a=lk5BG7N5H8PWgCHgm1c&s=20"
+ },
+ "x.com/status/2127030252514017662": {
+  "description": "Post by Suraj (@surajmaurya_m)",
+  "fetchedAt": "2026-11-30T15:30:32+00:00",
+  "ok": true,
+  "title": "how cooked is your job?",
+  "url": "https://x.com/surajmaurya_m/status/2127030252514017662?a=KuvUEA8JxVPGosbdK9k&s=20"
  },
  "xda-developers.com/89-million-steam-account-details-leak": {
   "description": "We're still not sure how it even happened.",

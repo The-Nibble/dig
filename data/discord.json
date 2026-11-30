@@ -7,7 +7,7 @@
   },
   "1085506605405175829": {
    "name": "liked-phrases",
-   "lastMessageId": "1571814782061904043"
+   "lastMessageId": "1576937357553311799"
   },
   "1085525451444854804": {
    "name": "link-gold-mine",
@@ -47,7 +47,7 @@
   },
   "1123407753151516683": {
    "name": "fun-tools",
-   "lastMessageId": "1571379793520369827"
+   "lastMessageId": "1576938009256005672"
   },
   "1128790553123897364": {
    "name": "research-papers",
@@ -55,7 +55,7 @@
   },
   "1147968181152006174": {
    "name": "general",
-   "lastMessageId": "1569597608291205142"
+   "lastMessageId": "1576850163425611936"
   },
   "1166653585237495818": {
    "name": "music-recommendations",
@@ -63,11 +63,11 @@
   },
   "1175446516933075166": {
    "name": "tech-gossip",
-   "lastMessageId": "1575822922923249706"
+   "lastMessageId": "1576736052465377311"
   },
   "1175798356023463998": {
    "name": "water-cooler",
-   "lastMessageId": "1575131097723830332"
+   "lastMessageId": "1576959022865584228"
   },
   "1175798441201389699": {
    "name": "welcome",
@@ -99,7 +99,7 @@
   },
   "1180013921088835679": {
    "name": "advent-of-code",
-   "lastMessageId": "1312388124843839571"
+   "lastMessageId": "1576850468142059574"
   },
   "1182590878091591781": {
    "name": "movie-recommendations",
@@ -107,7 +107,7 @@
   },
   "1183452888517845044": {
    "name": "random",
-   "lastMessageId": "1555595734278209616"
+   "lastMessageId": "1576940642238726350"
   },
   "1188412135823396951": {
    "name": "leet-code",
@@ -123,11 +123,11 @@
   },
   "1193261453436788866": {
    "name": "ai-links",
-   "lastMessageId": "1569597652834852944"
+   "lastMessageId": "1576959285299253390"
   },
   "1196900698265239643": {
    "name": "fonts",
-   "lastMessageId": "1546978592716759122"
+   "lastMessageId": "1576853753666076785"
   },
   "1202248130406658098": {
    "name": "business-reads",
@@ -27519,6 +27519,156 @@
     },
     {
      "url": "https://twitter.com/rauchg/status/2126416223592473046?a=-gsfcbt1bjlW80IGYik&s=19",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1576677011034738788",
+   "ch": "1175446516933075166",
+   "ts": "2026-11-29T19:11:32.673000+00:00",
+   "author": "_m_a_d_a_r_a.",
+   "said": "not sire how true it is",
+   "urls": [
+    {
+     "url": "https://x.com/franzbruckhoff/status/2125947141730251005?a=c_VXj2CJl97cCMzjGRA&s=46",
+     "text": null
+    },
+    {
+     "url": "https://twitter.com/franzbruckhoff/status/2125947141730251005?a=c_VXj2CJl97cCMzjGRA&s=46",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1576677191012458527",
+   "ch": "1175446516933075166",
+   "ts": "2026-11-29T19:12:15.583000+00:00",
+   "author": "_m_a_d_a_r_a.",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://cirg.org/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1576850163425611936",
+   "ch": "1147968181152006174",
+   "ts": "2026-11-30T06:39:35.420000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://aistudio.google.com/learn/claim-google-ai-plan-credits-in-ai-studio?e=0",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1576853753666076785",
+   "ch": "1196900698265239643",
+   "ts": "2026-11-30T06:53:51.400000+00:00",
+   "author": "aashutosh",
+   "said": "shared by <@454971954546343948>",
+   "urls": [
+    {
+     "url": "https://helixdb.github.io/helix-mono/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1576854942436688029",
+   "ch": "1183452888517845044",
+   "ts": "2026-11-30T06:58:34.825000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://www.bricelab.dev/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1576938009256005672",
+   "ch": "1123407753151516683",
+   "ts": "2026-11-30T12:28:39.498000+00:00",
+   "author": "aashutosh",
+   "said": "cc: <@391828293495816192> <@592216222154620938>",
+   "urls": [
+    {
+     "url": "https://vimana.live/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1576938930694131773",
+   "ch": "1183452888517845044",
+   "ts": "2026-11-30T12:32:19.186000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://x.com/votesa/status/2127028513974988812?a=lk5BG7N5H8PWgCHgm1c&s=20",
+     "text": null
+    },
+    {
+     "url": "https://twitter.com/votesa/status/2127028513974988812?a=lk5BG7N5H8PWgCHgm1c&s=20",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1576940642238726350",
+   "ch": "1183452888517845044",
+   "ts": "2026-11-30T12:39:07.250000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://x.com/surajmaurya_m/status/2127030252514017662?a=KuvUEA8JxVPGosbdK9k&s=20",
+     "text": null
+    },
+    {
+     "url": "https://twitter.com/surajmaurya_m/status/2127030252514017662?a=KuvUEA8JxVPGosbdK9k&s=20",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1576957174444200117",
+   "ch": "1175798356023463998",
+   "ts": "2026-11-30T13:44:48.835000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://x.com/mikepat711/status/2126799518348005883?a=Eh0Cjw3q6vrfqC2Ttrg&s=19",
+     "text": null
+    },
+    {
+     "url": "https://twitter.com/mikepat711/status/2126799518348005883?a=Eh0Cjw3q6vrfqC2Ttrg&s=19",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1576959285299253390",
+   "ch": "1193261453436788866",
+   "ts": "2026-11-30T13:53:12.102000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://x.com/GeminiApp/status/2126693417845768629?a=OnKvW2haAJN6i333V3g&s=20",
+     "text": null
+    },
+    {
+     "url": "https://twitter.com/GeminiApp/status/2126693417845768629?a=OnKvW2haAJN6i333V3g&s=20",
      "text": null
     }
    ]
