@@ -3,7 +3,7 @@
  "channels": {
   "1085505475874930738": {
    "name": "good-reads",
-   "lastMessageId": "1536190413067518014"
+   "lastMessageId": "1577272262330028213"
   },
   "1085506605405175829": {
    "name": "liked-phrases",
@@ -11,7 +11,7 @@
   },
   "1085525451444854804": {
    "name": "link-gold-mine",
-   "lastMessageId": "1575099429843632148"
+   "lastMessageId": "1577291723149942887"
   },
   "1086582190038593637": {
    "name": "to-read",
@@ -27,7 +27,7 @@
   },
   "1088925292099289088": {
    "name": "dev-tooling",
-   "lastMessageId": "1576079212060737787"
+   "lastMessageId": "1577157163833491597"
   },
   "1088931065609080922": {
    "name": "infra-links",
@@ -99,7 +99,7 @@
   },
   "1180013921088835679": {
    "name": "advent-of-code",
-   "lastMessageId": "1576850468142059574"
+   "lastMessageId": "1577334313903456289"
   },
   "1182590878091591781": {
    "name": "movie-recommendations",
@@ -127,7 +127,7 @@
   },
   "1196900698265239643": {
    "name": "fonts",
-   "lastMessageId": "1576853753666076785"
+   "lastMessageId": "1577019571506778203"
   },
   "1202248130406658098": {
    "name": "business-reads",
@@ -27669,6 +27669,58 @@
     },
     {
      "url": "https://twitter.com/GeminiApp/status/2126693417845768629?a=OnKvW2haAJN6i333V3g&s=20",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1577019571506778203",
+   "ch": "1196900698265239643",
+   "ts": "2026-11-30T17:52:45.454000+00:00",
+   "author": "Wolverine",
+   "said": "I've patched it to include ligatures and nerd font if someone is interested",
+   "urls": [
+    {
+     "url": "https://github.com/piyush-pawar-17/dotfiles",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1577157163833491597",
+   "ch": "1088925292099289088",
+   "ts": "2026-12-01T02:59:30.021000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://github.com/pgrundev/pgbot",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1577272262330028213",
+   "ch": "1085505475874930738",
+   "ts": "2026-12-01T10:36:51.641000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1577291723149942887",
+   "ch": "1085525451444854804",
+   "ts": "2026-12-01T11:54:11.462000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://cs329z.stanford.edu/",
      "text": null
     }
    ]

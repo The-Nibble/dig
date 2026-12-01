@@ -1090,6 +1090,13 @@
   "title": "Introducing Flagship: feature flags built for the age of AI",
   "url": "https://blog.cloudflare.com/flagship/"
  },
+ "blog.cloudflare.com/pq-is-still-safe": {
+  "description": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+  "fetchedAt": "2026-12-01T22:41:05+00:00",
+  "ok": true,
+  "title": "Post-quantum cryptography is still safe",
+  "url": "https://blog.cloudflare.com/pq-is-still-safe/"
+ },
  "blog.cloudflare.com/the-story-of-web-framework-hono-from-the-creator-of-hono": {
   "description": "Hono is a web framework that is fast, lightweight, and built using the Web Standards API. Hear the story of Hono by the creator of Hono.",
   "fetchedAt": "2026-08-29T05:01:46+00:00",
@@ -2048,6 +2055,13 @@
   "ok": true,
   "title": "You and Your Research",
   "url": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html"
+ },
+ "cs329z.stanford.edu/": {
+  "description": "Official course website for Stanford CS329Z: Engineering AI Agents — schedule, project, coursework, and logistics.",
+  "fetchedAt": "2026-12-01T22:41:05+00:00",
+  "ok": true,
+  "title": "Stanford CS329Z | Engineering AI Agents",
+  "url": "https://cs329z.stanford.edu/"
  },
  "csswizardry.com/2026/04/font-family-doesnt-fall-back-the-way-you-think": {
   "description": null,
@@ -4366,6 +4380,13 @@
   "title": "PeculiarVentures/PKI.js",
   "url": "https://github.com/PeculiarVentures/PKI.js"
  },
+ "github.com/pgrundev/pgbot": {
+  "description": "Postgres intelligence for ai agents.",
+  "fetchedAt": "2026-12-01T22:41:05+00:00",
+  "ok": true,
+  "title": "pgrundev/pgbot",
+  "url": "https://github.com/pgrundev/pgbot"
+ },
  "github.com/pgvector/pgvector-node": {
   "description": "Pgvector support for Node.js, Deno, and Bun (and TypeScript)",
   "fetchedAt": "2026-08-29T06:18:49+00:00",
@@ -4379,6 +4400,13 @@
   "ok": true,
   "title": "pickle-com/glass",
   "url": "https://github.com/pickle-com/glass"
+ },
+ "github.com/piyush-pawar-17/dotfiles": {
+  "description": "Terminal supremacy🧑🏻‍💻.",
+  "fetchedAt": "2026-12-01T22:41:05+00:00",
+  "ok": true,
+  "title": "piyush-pawar-17/dotfiles",
+  "url": "https://github.com/piyush-pawar-17/dotfiles"
  },
  "github.com/pomdtr/tweety": {
   "description": "An integrated terminal for your browser.",
@@ -7192,7 +7220,7 @@
  },
  "nytimes.com/2024/03/07/us/voyager-1-nasa-mission.html?smid=url-share&unlocked_article_code=1.a00.l46B.BEaTxh3R8783": {
   "error": "FetchError: HTTP 403 from https://www.nytimes.com/2024/03/07/us/voyager-1-nasa-mission.html?smid=url-share&unlocked_article_code=1.a00.l46B.BEaTxh3R8783",
-  "fetchedAt": "2026-11-01T11:18:00+00:00",
+  "fetchedAt": "2026-12-01T22:41:05+00:00",
   "ok": false,
   "url": "https://www.nytimes.com/2024/03/07/us/voyager-1-nasa-mission.html?smid=url-share&unlocked_article_code=1.a00.l46B.BEaTxh3R8783"
  },
