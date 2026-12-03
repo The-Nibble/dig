@@ -11,7 +11,7 @@
   },
   "1085525451444854804": {
    "name": "link-gold-mine",
-   "lastMessageId": "1577291723149942887"
+   "lastMessageId": "1577577896564891688"
   },
   "1086582190038593637": {
    "name": "to-read",
@@ -31,7 +31,7 @@
   },
   "1088931065609080922": {
    "name": "infra-links",
-   "lastMessageId": "1460269153737904321"
+   "lastMessageId": "1577578230334885970"
   },
   "1102280543879565463": {
    "name": "book-recommendations",
@@ -55,7 +55,7 @@
   },
   "1147968181152006174": {
    "name": "general",
-   "lastMessageId": "1576850163425611936"
+   "lastMessageId": "1577712967145889904"
   },
   "1166653585237495818": {
    "name": "music-recommendations",
@@ -83,7 +83,7 @@
   },
   "1178387856612392990": {
    "name": "ai-research",
-   "lastMessageId": "1416410466770747422"
+   "lastMessageId": "1577712520603631818"
   },
   "1178387888828858498": {
    "name": "web-dev",
@@ -27721,6 +27721,66 @@
    "urls": [
     {
      "url": "https://cs329z.stanford.edu/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1577577896564891688",
+   "ch": "1085525451444854804",
+   "ts": "2026-12-02T06:51:20.521000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://build-your-own.org/database/#table-of-contents",
+     "text": null
+    },
+    {
+     "url": "https://build-your-own.org/database/",
+     "text": "Build Your Own Database From Scratch in Go | Build\nYour Own Databas..."
+    }
+   ]
+  },
+  {
+   "id": "1577578230334885970",
+   "ch": "1088931065609080922",
+   "ts": "2026-12-02T06:52:40.098000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://sadservers.com/advent2026",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1577712520603631818",
+   "ch": "1178387856612392990",
+   "ts": "2026-12-02T15:46:17.393000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://x.com/thepushkarp/status/2128144108502110249?a=3a5S-R21dLNdA0m7FiU&s=19",
+     "text": null
+    },
+    {
+     "url": "https://twitter.com/thepushkarp/status/2128144108502110249?a=3a5S-R21dLNdA0m7FiU&s=19",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1577712660991053876",
+   "ch": "1147968181152006174",
+   "ts": "2026-12-02T15:46:50.864000+00:00",
+   "author": "_m_a_d_a_r_a.",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://www.reddit.com/r/claudeskills/s/CYBHVUhwLu",
      "text": null
     }
    ]

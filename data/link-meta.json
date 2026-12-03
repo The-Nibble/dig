@@ -1478,6 +1478,13 @@
   "title": "Reflag: Feature flags on autopilot",
   "url": "https://bucket.co/"
  },
+ "build-your-own.org/database": {
+  "description": "Build Your Own Database From Scratch in Go - From B+Tree To SQL.",
+  "fetchedAt": "2026-12-03T03:51:45+00:00",
+  "ok": true,
+  "title": "Build Your Own Database From Scratch in Go | Build Your Own Database From Scratch in Go",
+  "url": "https://build-your-own.org/database/#table-of-contents"
+ },
  "builder.io/blog/hydration-tree-resumability-map?ck_subscriber_id=1652259708": {
   "description": "Different shapes of hydration have various advantages and disadvantages, but are fundamentally the same. Resumability is a different kind of algorithm.",
   "fetchedAt": "2026-08-29T05:01:46+00:00",
@@ -8313,6 +8320,12 @@
   "title": "Reddit",
   "url": "https://www.reddit.com/r/ChatGPT/s/CEkYkcLPFY"
  },
+ "reddit.com/r/claudeskills/s/cybhvuhwlu": {
+  "error": "FetchError: HTTP 403 from https://www.reddit.com/r/claudeskills/s/CYBHVUhwLu",
+  "fetchedAt": "2026-12-03T03:51:45+00:00",
+  "ok": false,
+  "url": "https://www.reddit.com/r/claudeskills/s/CYBHVUhwLu"
+ },
  "reddit.com/r/coolguides/s/v3d81glvxp": {
   "description": null,
   "fetchedAt": "2026-08-29T05:01:46+00:00",
@@ -8618,6 +8631,13 @@
   "ok": true,
   "title": "SaaS Pricing Explorer - Find the right pricing model",
   "url": "https://saaspricingexplorer.hyperline.co/"
+ },
+ "sadservers.com/advent2026": {
+  "description": "Linux Troubleshooting Labs Interview DevOps SRE.",
+  "fetchedAt": "2026-12-03T03:51:45+00:00",
+  "ok": true,
+  "title": "Advent of Sysadmin 2026 | SadServers",
+  "url": "https://sadservers.com/advent2026"
  },
  "sahilbloom.com/": {
   "description": "I explore my curiosity and share what I learn along the way. Gave up a grand slam on ESPN in 2012 and still waiting for it to land.",
@@ -13117,6 +13137,13 @@
   "ok": true,
   "title": "how cooked is your job?",
   "url": "https://x.com/surajmaurya_m/status/2127030252514017662?a=KuvUEA8JxVPGosbdK9k&s=20"
+ },
+ "x.com/status/2128144108502110249": {
+  "description": "Post by pushkar (@thepushkarp)",
+  "fetchedAt": "2026-12-03T03:51:45+00:00",
+  "ok": true,
+  "title": "fun sidequest with @romitjain_ and @OG_tejeshbhalla 🙌",
+  "url": "https://x.com/thepushkarp/status/2128144108502110249?a=3a5S-R21dLNdA0m7FiU&s=19"
  },
  "xda-developers.com/89-million-steam-account-details-leak": {
   "description": "We're still not sure how it even happened.",
