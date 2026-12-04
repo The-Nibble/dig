@@ -55,7 +55,7 @@
   },
   "1147968181152006174": {
    "name": "general",
-   "lastMessageId": "1577712967145889904"
+   "lastMessageId": "1578052070194286614"
   },
   "1166653585237495818": {
    "name": "music-recommendations",
@@ -27781,6 +27781,23 @@
    "urls": [
     {
      "url": "https://www.reddit.com/r/claudeskills/s/CYBHVUhwLu",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1578052070194286614",
+   "ch": "1147968181152006174",
+   "ts": "2026-12-03T14:15:32.324000+00:00",
+   "author": "aashutosh",
+   "said": "🚨",
+   "urls": [
+    {
+     "url": "https://x.com/eastdakota/status/2128329678633287903?s=19",
+     "text": null
+    },
+    {
+     "url": "https://twitter.com/eastdakota/status/2128329678633287903?s=19",
      "text": null
     }
    ]
