@@ -1521,6 +1521,13 @@
   "title": "‘Triple-star system’: NASA’s Hubble Telescope captures mysterious activity in a nebula located 550 light-years away",
   "url": "https://www.businesstoday.in/visualstories/news/triple-star-system-nasas-hubble-telescope-captures-mysterious-activity-in-a-nebula-located-550-light-years-away-136257-16-05-2024"
  },
+ "buttons.joshwcomeau.com/": {
+  "description": "A free collection of 50+ professionally-recorded multi-sampled clicks and toggles. Distributed via NPM.",
+  "fetchedAt": "2026-12-05T13:23:43+00:00",
+  "ok": true,
+  "title": "Button Sounds — tactile SFX for your UI",
+  "url": "https://buttons.joshwcomeau.com/"
+ },
  "bytecodealliance.org/articles/jco-1.0": {
   "description": "We’re happy to announce the 1.0 release of Jco: a native JavascriptWebAssembly toolchain and runtime built for WebAssembly Components and WASI0.2 1. Jco cannatively run Wasm Components inside of Node.js, making it easy to take librariesw...",
   "fetchedAt": "2026-08-29T05:01:46+00:00",
@@ -4330,6 +4337,13 @@
   "ok": true,
   "title": "noahbald/oxvg",
   "url": "https://github.com/noahbald/oxvg"
+ },
+ "github.com/nolabs-ai/nono": {
+  "description": "Agent runtime security - zero trust, zero setup, zero latency agent sandboxing.",
+  "fetchedAt": "2026-12-05T13:23:43+00:00",
+  "ok": true,
+  "title": "nolabs-ai/nono",
+  "url": "https://github.com/nolabs-ai/nono"
  },
  "github.com/o1-waitlist-signup": {
   "description": "GitHub Copilot works alongside you directly in your editor, suggesting whole lines or entire functions for you.",
