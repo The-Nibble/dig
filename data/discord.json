@@ -83,7 +83,7 @@
   },
   "1178387856612392990": {
    "name": "ai-research",
-   "lastMessageId": "1577712520603631818"
+   "lastMessageId": "1579840437122891917"
   },
   "1178387888828858498": {
    "name": "web-dev",
@@ -27824,6 +27824,19 @@
    "urls": [
     {
      "url": "https://buttons.joshwcomeau.com/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1579840132423352390",
+   "ch": "1178387856612392990",
+   "ts": "2026-12-08T12:40:39.580000+00:00",
+   "author": "_m_a_d_a_r_a.",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://luma.com/g4oeals0",
      "text": null
     }
    ]
