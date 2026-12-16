@@ -3221,9 +3221,10 @@
   "url": "https://fontsensei.com/"
  },
  "foodnevercomes.com/": {
-  "error": "FetchError: HTTP 403 from https://foodnevercomes.com/",
-  "fetchedAt": "2026-11-15T11:58:18+00:00",
-  "ok": false,
+  "description": "A dopamine site from the viral Korean trend. Order food and drinks from 24 countries, catch a flash deal, split a group order with friends, then take a call from the rider explaining there was never any food. You never pay.",
+  "fetchedAt": "2026-12-16T00:25:10+00:00",
+  "ok": true,
+  "title": "FoodNeverComes — Fake Food Delivery: Order the Food, Skip the Bill",
   "url": "https://foodnevercomes.com/"
  },
  "foojay.io/today/indexing-all-of-wikipedia-on-a-laptop": {
@@ -4788,6 +4789,13 @@
   "title": "wagoodman/dive",
   "url": "https://github.com/wagoodman/dive"
  },
+ "github.com/walidboulanouar/freefall": {
+  "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+  "fetchedAt": "2026-12-16T00:25:10+00:00",
+  "ok": true,
+  "title": "walidboulanouar/freefall",
+  "url": "https://github.com/walidboulanouar/freefall"
+ },
  "github.com/wasmerio/wasmer-js": {
   "description": "Monorepo for Javascript WebAssembly packages by Wasmer.",
   "fetchedAt": "2026-08-29T05:01:46+00:00",
@@ -5435,6 +5443,13 @@
   "ok": true,
   "title": "Three Lessons I've Learned at Manus | Ivan Leo",
   "url": "https://ivanleo.com/blog/three-lessons-manus"
+ },
+ "jackandjill.ai/": {
+  "description": "Jack is the AI agent for careers. Jill is the AI agent for hiring. Together they introduce remarkable people to ambitious companies.",
+  "fetchedAt": "2026-12-16T00:25:10+00:00",
+  "ok": true,
+  "title": "Jack & Jill: where remarkable people meet ambitious companies",
+  "url": "https://www.jackandjill.ai/"
  },
  "jacklandrin.github.io/macos%20app/2021/12/01/onlyswitch.html": {
   "description": "A macOS menu bar app providing toggle switches for routine tasks like dark mode, hiding desktop icons, and hiding the MacBook Pro notch.",
@@ -13172,6 +13187,13 @@
   "ok": true,
   "title": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we…",
   "url": "https://x.com/eastdakota/status/2128329678633287903?s=19"
+ },
+ "x.com/status/2132632252471205947": {
+  "description": "🔴 CRITICAL · Apple macOS: 2 new CVEs Worst (9.8): path traversal (CVE-2026-132473) 👉 Fix: see advisories https://cve.now/CVE-2026-132473?release=r-3d7821587394d9ee&utm_source=x&utm_medium=social&utm_campaign=cvedotnow&utm_content=rollup.",
+  "fetchedAt": "2026-12-16T00:25:10+00:00",
+  "ok": true,
+  "title": "🔴 CRITICAL · Apple macOS: 2 new CVEs Worst (9.8): path traversal (CVE-2026-132473) 👉 Fix: see advisories…",
+  "url": "https://x.com/cvedotnow/status/2132632252471205947?a=3SyKNWNyPryARbMNsR0&s=19"
  },
  "xda-developers.com/89-million-steam-account-details-leak": {
   "description": "We're still not sure how it even happened.",
