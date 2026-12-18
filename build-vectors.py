@@ -32,13 +32,23 @@ if data.get('vectorHash') != corpus_hash:
                      'run build-page.py first')
 
 tok = Tokenizer.from_file(os.path.join(M, 'tokenizer.json'))
-tok.enable_truncation(max_length=256)
-tok.enable_padding()
+# tokenizers 1.0 moved truncation and padding onto the tokenizer itself and
+# routes encoding through a compiled handle; 0.x configured it in place and
+# encoded directly. Support both so a local venv on either major still works.
+if hasattr(tok, 'compile'):
+    from tokenizers import Padding, Truncation
+    tok.truncation = Truncation(max_length=256)
+    tok.padding = Padding()
+    encoder = tok.compile()
+else:
+    tok.enable_truncation(max_length=256)
+    tok.enable_padding()
+    encoder = tok
 sess = ort.InferenceSession(os.path.join(M, 'onnx', 'model_quantized.onnx'),
                             providers=['CPUExecutionProvider'])
 
 def embed(batch):
-    encs = tok.encode_batch(batch)
+    encs = encoder.encode_batch(batch)
     ids = np.array([e.ids for e in encs], dtype=np.int64)
     mask = np.array([e.attention_mask for e in encs], dtype=np.int64)
     types = np.zeros_like(ids)

@@ -54,7 +54,9 @@ jobs:
           status=0
           python3 vectors-stale.py || status=$?
           if [ "$status" -eq 0 ]; then
-            pip install --quiet onnxruntime tokenizers numpy
+            # tokenizers 1.0 rewrote the encode API and broke this job; cap the
+            # major so the next rewrite can't take the daily index down silently
+            pip install --quiet onnxruntime "tokenizers>=1,<2" numpy
             python3 build-vectors.py
           elif [ "$status" -eq 1 ]; then
             echo "vectors already match the index - nothing to rebuild"
