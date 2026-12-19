@@ -2822,6 +2822,13 @@
   "title": "p5.js Web Editor",
   "url": "https://editor.p5js.org/isohedral/full/vJa5RiZWs"
  },
+ "edjefferson.com/localpedia": {
+  "description": "Wikipedia, but only for things a half hour walk from you.",
+  "fetchedAt": "2026-12-19T05:09:13+00:00",
+  "ok": true,
+  "title": "Localpedia: A Local Encyclopedia For Local People",
+  "url": "https://edjefferson.com/localpedia/"
+ },
  "ee.columbia.edu/~dpwe/papers/wang03-shazam.pdf": {
   "description": "Shazam's technical paper describing a noise-resistant, scalable audio fingerprinting algorithm for identifying music from short microphone samples.",
   "fetchedAt": "2026-08-29T06:42:06+00:00",
@@ -3539,6 +3546,13 @@
   "ok": true,
   "title": "anthropics/courses",
   "url": "https://github.com/anthropics/courses"
+ },
+ "github.com/anthropics/rattle": {
+  "description": null,
+  "fetchedAt": "2026-12-19T05:09:13+00:00",
+  "ok": true,
+  "title": "anthropics/rattle",
+  "url": "https://github.com/anthropics/rattle"
  },
  "github.com/arethetypeswrong/arethetypeswrong.github.io": {
   "description": "Tool for analyzing TypeScript types of npm packages.",
@@ -13194,6 +13208,13 @@
   "ok": true,
   "title": "🔴 CRITICAL · Apple macOS: 2 new CVEs Worst (9.8): path traversal (CVE-2026-132473) 👉 Fix: see advisories…",
   "url": "https://x.com/cvedotnow/status/2132632252471205947?a=3SyKNWNyPryARbMNsR0&s=19"
+ },
+ "x.com/status/2133636197192810696": {
+  "description": "Security release: Node.js 26.15.1 is now available and addresses a critical severity vulnerability in JSON.parse() (CVE-2026-143945). Users of the 26.x release line should upgrade to 26.15.1 or later. Node.js 24.x and 22.x are not affected. https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability.",
+  "fetchedAt": "2026-12-19T05:09:13+00:00",
+  "ok": true,
+  "title": "Security release: Node.js 26.15.1 is now available and addresses a critical severity vulnerability in…",
+  "url": "https://x.com/nodejs/status/2133636197192810696?a=hT_RI2Dv0iVq-NWniLA&s=46"
  },
  "xda-developers.com/89-million-steam-account-details-leak": {
   "description": "We're still not sure how it even happened.",

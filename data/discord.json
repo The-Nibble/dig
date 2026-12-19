@@ -27,7 +27,7 @@
   },
   "1088925292099289088": {
    "name": "dev-tooling",
-   "lastMessageId": "1582388734907781344"
+   "lastMessageId": "1583702504649007184"
   },
   "1088931065609080922": {
    "name": "infra-links",
@@ -47,7 +47,7 @@
   },
   "1123407753151516683": {
    "name": "fun-tools",
-   "lastMessageId": "1578659170008170556"
+   "lastMessageId": "1582797929352134789"
   },
   "1128790553123897364": {
    "name": "research-papers",
@@ -67,7 +67,7 @@
   },
   "1175798356023463998": {
    "name": "water-cooler",
-   "lastMessageId": "1582336621271842927"
+   "lastMessageId": "1583543000108245104"
   },
   "1175798441201389699": {
    "name": "welcome",
@@ -87,7 +87,7 @@
   },
   "1178387888828858498": {
    "name": "web-dev",
-   "lastMessageId": "1530634133821456606"
+   "lastMessageId": "1583324833289084958"
   },
   "1179735460084449281": {
    "name": "lil-projects",
@@ -135,7 +135,7 @@
   },
   "1206003051106934784": {
    "name": "mobile-dev",
-   "lastMessageId": "1469180747134009428"
+   "lastMessageId": "1583358380310007941"
   },
   "1215612245967376394": {
    "name": "cosmos",
@@ -27880,6 +27880,49 @@
    "urls": [
     {
      "url": "https://github.com/walidboulanouar/freefall",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1582797929352134789",
+   "ch": "1123407753151516683",
+   "ts": "2026-12-16T16:33:53.321000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://edjefferson.com/localpedia/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1583324833289084958",
+   "ch": "1178387888828858498",
+   "ts": "2026-12-18T03:27:37.009000+00:00",
+   "author": "_m_a_d_a_r_a.",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://x.com/nodejs/status/2133636197192810696?a=hT_RI2Dv0iVq-NWniLA&s=46",
+     "text": null
+    },
+    {
+     "url": "https://twitter.com/nodejs/status/2133636197192810696?a=hT_RI2Dv0iVq-NWniLA&s=46",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1583702504649007184",
+   "ch": "1088925292099289088",
+   "ts": "2026-12-19T04:28:20.878000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://github.com/anthropics/rattle",
      "text": null
     }
    ]
