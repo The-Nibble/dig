@@ -149,7 +149,7 @@ chat furniture and channel-specific classification.
 
 If the ordered title-and-description corpus changed, regenerate the precomputed
 smart-search vectors and their fingerprint metadata (needs `onnxruntime`,
-`tokenizers`, `numpy`):
+`tokenizers` 1.x, `numpy`):
 
 ```sh
 python3 build-vectors.py   # embeds the corpus with the vendored model -> vectors.f32

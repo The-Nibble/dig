@@ -6,13 +6,13 @@ vectors live in the same space as the query vectors transformers.js produces.
 Reads the entries inlined in index.html, writes vectors.f32 (raw little-endian
 float32, N * 384, in entry order) next to it.
 
-Deps (not stdlib): onnxruntime, tokenizers, numpy. Run after build-index.py:
+Deps (not stdlib): onnxruntime, tokenizers 1.x, numpy. Run after build-index.py:
     python3 build-vectors.py
 """
 import json, os, sys, random
 import numpy as np
 import onnxruntime as ort
-from tokenizers import Tokenizer
+from tokenizers import Padding, Tokenizer, Truncation
 
 from vector_corpus import fingerprint, read_bootstrap, texts_for
 
@@ -32,13 +32,16 @@ if data.get('vectorHash') != corpus_hash:
                      'run build-page.py first')
 
 tok = Tokenizer.from_file(os.path.join(M, 'tokenizer.json'))
-tok.enable_truncation(max_length=256)
-tok.enable_padding()
+# tokenizers 1.x configures truncation and padding on the tokenizer, then hands
+# out a compiled handle that does the encoding.
+tok.truncation = Truncation(max_length=256)
+tok.padding = Padding()
+encoder = tok.compile()
 sess = ort.InferenceSession(os.path.join(M, 'onnx', 'model_quantized.onnx'),
                             providers=['CPUExecutionProvider'])
 
 def embed(batch):
-    encs = tok.encode_batch(batch)
+    encs = encoder.encode_batch(batch)
     ids = np.array([e.ids for e in encs], dtype=np.int64)
     mask = np.array([e.attention_mask for e in encs], dtype=np.int64)
     types = np.zeros_like(ids)
