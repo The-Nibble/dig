@@ -6,13 +6,13 @@ vectors live in the same space as the query vectors transformers.js produces.
 Reads the entries inlined in index.html, writes vectors.f32 (raw little-endian
 float32, N * 384, in entry order) next to it.
 
-Deps (not stdlib): onnxruntime, tokenizers, numpy. Run after build-index.py:
+Deps (not stdlib): onnxruntime, tokenizers 1.x, numpy. Run after build-index.py:
     python3 build-vectors.py
 """
 import json, os, sys, random
 import numpy as np
 import onnxruntime as ort
-from tokenizers import Tokenizer
+from tokenizers import Padding, Tokenizer, Truncation
 
 from vector_corpus import fingerprint, read_bootstrap, texts_for
 
@@ -32,18 +32,11 @@ if data.get('vectorHash') != corpus_hash:
                      'run build-page.py first')
 
 tok = Tokenizer.from_file(os.path.join(M, 'tokenizer.json'))
-# tokenizers 1.0 moved truncation and padding onto the tokenizer itself and
-# routes encoding through a compiled handle; 0.x configured it in place and
-# encoded directly. Support both so a local venv on either major still works.
-if hasattr(tok, 'compile'):
-    from tokenizers import Padding, Truncation
-    tok.truncation = Truncation(max_length=256)
-    tok.padding = Padding()
-    encoder = tok.compile()
-else:
-    tok.enable_truncation(max_length=256)
-    tok.enable_padding()
-    encoder = tok
+# tokenizers 1.x configures truncation and padding on the tokenizer, then hands
+# out a compiled handle that does the encoding.
+tok.truncation = Truncation(max_length=256)
+tok.padding = Padding()
+encoder = tok.compile()
 sess = ort.InferenceSession(os.path.join(M, 'onnx', 'model_quantized.onnx'),
                             providers=['CPUExecutionProvider'])
 
