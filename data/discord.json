@@ -27,7 +27,7 @@
   },
   "1088925292099289088": {
    "name": "dev-tooling",
-   "lastMessageId": "1583702504649007184"
+   "lastMessageId": "1583961105116565546"
   },
   "1088931065609080922": {
    "name": "infra-links",
@@ -27923,6 +27923,19 @@
    "urls": [
     {
      "url": "https://github.com/anthropics/rattle",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1583961105116565546",
+   "ch": "1088925292099289088",
+   "ts": "2026-12-19T21:35:56.034000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://yashpreetbathla.github.io/pg-xray/",
      "text": null
     }
    ]
