@@ -27,7 +27,7 @@
   },
   "1088925292099289088": {
    "name": "dev-tooling",
-   "lastMessageId": "1583961105116565546"
+   "lastMessageId": "1584463979512856636"
   },
   "1088931065609080922": {
    "name": "infra-links",
@@ -27936,6 +27936,19 @@
    "urls": [
     {
      "url": "https://yashpreetbathla.github.io/pg-xray/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1584463979512856636",
+   "ch": "1088925292099289088",
+   "ts": "2026-12-21T06:54:10.633000+00:00",
+   "author": "Wolverine",
+   "said": "For the 2 people using git in the terminal",
+   "urls": [
+    {
+     "url": "https://github.com/piyush-pawar-17/dotfiles/tree/main/zsh/git-helpers",
      "text": null
     }
    ]
