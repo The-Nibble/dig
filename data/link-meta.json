@@ -3407,6 +3407,13 @@
   "ok": false,
   "url": "https://git.gaozih.top/"
  },
+ "git.gp/": {
+  "description": "Race through a city built from your GitHub contributions. Set the fastest lap or challenge a friend.",
+  "fetchedAt": "2026-12-22T11:40:10+00:00",
+  "ok": true,
+  "title": "git.gp — Race your commits",
+  "url": "https://www.git.gp/"
+ },
  "github.blog/2023-04-26-cli-tricks-every-developer-should-know": {
   "description": "Learn some tips, tricks, and tools for mastering the command line from GitHub’s own developers.",
   "fetchedAt": "2026-08-29T05:01:46+00:00",
@@ -7913,6 +7920,13 @@
   "title": "Podmob | Insights From Any Podcast in Seconds",
   "url": "https://www.podmob.com/",
   "via": "agent"
+ },
+ "points.casa/credit-cards": {
+  "description": "The 68 Indian credit cards whose points become flights and hotel stays, ranked by what they bought in our real flight and hotel searches: fees, income bars, transfer partners and what changed, from HDFC, Axis, SBI, HSBC, Amex, ICICI, IDFC FIRST, IndusInd, Kotak, YES, AU, RBL, BOBCARD, Jupiter, Equitas.",
+  "fetchedAt": "2026-12-22T11:40:10+00:00",
+  "ok": true,
+  "title": "India's Travel Credit Cards, Ranked by Real Flights and Stays | PointsCasa Cards",
+  "url": "https://points.casa/credit-cards/"
  },
  "pola.rs/": {
   "description": "Polars is a high-performance DataFrame library for Python and Rust. Built on Apache Arrow, it.",
