@@ -394,6 +394,13 @@
   "title": "Project Vend: Can Claude run a small shop? (And why does that matter?)",
   "url": "https://www.anthropic.com/research/project-vend-1"
  },
+ "anthropic.com/research/will-claude-discover-dark-matter": {
+  "description": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL) experiment.",
+  "fetchedAt": "2026-12-23T11:31:10+00:00",
+  "ok": true,
+  "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+  "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter"
+ },
  "antigravity.google/": {
   "description": "Experience liftoff with the next-gen agent platform.",
   "fetchedAt": "2026-08-29T05:01:46+00:00",

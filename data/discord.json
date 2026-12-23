@@ -71,7 +71,7 @@
   },
   "1175798441201389699": {
    "name": "welcome",
-   "lastMessageId": "1543108998658785341"
+   "lastMessageId": "1584965107174342667"
   },
   "1178381917092073472": {
    "name": "memes",
@@ -139,7 +139,7 @@
   },
   "1215612245967376394": {
    "name": "cosmos",
-   "lastMessageId": "1540943267091456061"
+   "lastMessageId": "1584992984708161536"
   },
   "1264832251498205234": {
    "name": "introductions",
@@ -27975,6 +27975,19 @@
    "urls": [
     {
      "url": "https://www.git.gp/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1584992984708161536",
+   "ch": "1215612245967376394",
+   "ts": "2026-12-22T17:56:15.300000+00:00",
+   "author": "_m_a_d_a_r_a.",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
      "text": null
     }
    ]
