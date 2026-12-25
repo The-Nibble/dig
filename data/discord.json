@@ -67,7 +67,7 @@
   },
   "1175798356023463998": {
    "name": "water-cooler",
-   "lastMessageId": "1583543000108245104"
+   "lastMessageId": "1585730996345643068"
   },
   "1175798441201389699": {
    "name": "welcome",
@@ -27988,6 +27988,23 @@
    "urls": [
     {
      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1585730996345643068",
+   "ch": "1175798356023463998",
+   "ts": "2026-12-24T18:48:50.986000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://x.com/GIFTNifty_Live/status/2136125203906441526?wN=MafOzGzilwj2RSxlaPY&s=19",
+     "text": null
+    },
+    {
+     "url": "https://twitter.com/GIFTNifty_Live/status/2136125203906441526?wN=MafOzGzilwj2RSxlaPY&s=19",
      "text": null
     }
    ]
