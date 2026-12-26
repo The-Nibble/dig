@@ -4542,6 +4542,13 @@
   "title": "secretlint/secretlint",
   "url": "https://github.com/secretlint/secretlint"
  },
+ "github.com/shantanugoel/chavanni": {
+  "description": "Chavanni is an extensible, local-first, agent-friendly, private portfolio and Indian tax workbench for a multi-PAN household.",
+  "fetchedAt": "2026-12-26T10:59:58+00:00",
+  "ok": true,
+  "title": "shantanugoel/chavanni",
+  "url": "https://github.com/shantanugoel/chavanni"
+ },
  "github.com/shayonj/pg_easy_replicate": {
   "description": "Easily setup logical replication and switchover to new database with minimal downtime.",
   "fetchedAt": "2026-08-29T05:01:46+00:00",
@@ -6299,6 +6306,13 @@
   "ok": true,
   "title": "Language Model Sketchbook, or Why I Hate Chatbots",
   "url": "https://maggieappleton.com/lm-sketchbook?ck_subscriber_id=1652259708"
+ },
+ "manasbihani.com/deeptech": {
+  "description": "Every active, unlisted Indian deep tech startup placed on the value chain it attacks: layers, micro-layers, business model, stage, rounds, valuations and sources.",
+  "fetchedAt": "2026-12-26T10:59:58+00:00",
+  "ok": true,
+  "title": "India Deep Tech Map — Manas Bihani",
+  "url": "https://manasbihani.com/deeptech/"
  },
  "manifest.build/": {
   "description": "The open source LLM router that connects your AI agents and harnesses to any provider in seconds. Subscriptions, pay-per-token, local models, and custom providers.",
@@ -9304,6 +9318,13 @@
   "fetchedAt": "2026-11-28T13:01:40+00:00",
   "ok": false,
   "url": "https://srijantech.hire.trakstar.com/jobs/fk0xn1k"
+ },
+ "ssh.gift/": {
+  "description": "Unwrap it, break it, unwrap another. No sign-up.",
+  "fetchedAt": "2026-12-26T10:59:58+00:00",
+  "ok": true,
+  "title": "A Linux VM for Christmas",
+  "url": "https://ssh.gift/"
  },
  "sshhole.com/": {
   "description": "Openssh on musl linux has been letting people into password-less accounts since 2016.",
