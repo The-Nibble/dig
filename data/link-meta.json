@@ -5788,7 +5788,7 @@
  },
  "klipy.com/gifs/liam-mc-ewan-what": {
   "error": "FetchError: HTTP 403 from https://klipy.com/gifs/liam-mc-ewan-what",
-  "fetchedAt": "2026-11-26T13:55:56+00:00",
+  "fetchedAt": "2026-12-27T11:11:41+00:00",
   "ok": false,
   "url": "https://klipy.com/gifs/liam-mc-ewan-what"
  },
@@ -13264,6 +13264,20 @@
   "ok": true,
   "title": "🚨 Bank of India suspends fund transfers after a suspected cyber breach! Six Indian banks have reported cyber…",
   "url": "https://x.com/GIFTNifty_Live/status/2136125203906441526?wN=MafOzGzilwj2RSxlaPY&s=19"
+ },
+ "x.com/status/2136907011824701926": {
+  "description": "Here's what's going on. Some people are gradually figuring out OTP generation endpoints, cracking them and transferring money to accounts that they purchase through third parties. These accounts then transfer to thousands of accounts around the country who withdraw cash and buy something (unclear) and give it to someone (unclear). (I think betting app payouts. These people are putting in real mone.",
+  "fetchedAt": "2026-12-27T11:11:41+00:00",
+  "ok": true,
+  "title": "Here's what's going on. Some people are gradually figuring out OTP generation endpoints, cracking them and…",
+  "url": "https://x.com/kingofknowwhere/status/2136907011824701926?RO=glj-51kOIKCIIEn0mXc&s=19"
+ },
+ "x.com/status/2136991704536555635": {
+  "description": "🇮🇳 CYBERATTACK: 121 government websites in India’s Rajasthan state were knocked offline for a second day after a cyberattack.",
+  "fetchedAt": "2026-12-27T11:11:41+00:00",
+  "ok": true,
+  "title": "🇮🇳 CYBERATTACK: 121 government websites in India’s Rajasthan state were knocked offline for a second day…",
+  "url": "https://x.com/BSCNews/status/2136991704536555635?2A=zXOHJvHZ6d0UF7sHZo4&s=19"
  },
  "xda-developers.com/89-million-steam-account-details-leak": {
   "description": "We're still not sure how it even happened.",

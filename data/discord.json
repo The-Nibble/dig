@@ -67,7 +67,7 @@
   },
   "1175798356023463998": {
    "name": "water-cooler",
-   "lastMessageId": "1585730996345643068"
+   "lastMessageId": "1586684648627638324"
   },
   "1175798441201389699": {
    "name": "welcome",
@@ -28044,6 +28044,40 @@
    "urls": [
     {
      "url": "https://ssh.gift/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1586623527501701242",
+   "ch": "1175798356023463998",
+   "ts": "2026-12-27T05:55:26.996000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://x.com/BSCNews/status/2136991704536555635?2A=zXOHJvHZ6d0UF7sHZo4&s=19",
+     "text": null
+    },
+    {
+     "url": "https://twitter.com/BSCNews/status/2136991704536555635?2A=zXOHJvHZ6d0UF7sHZo4&s=19",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1586684648627638324",
+   "ch": "1175798356023463998",
+   "ts": "2026-12-27T09:58:19.408000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://x.com/kingofknowwhere/status/2136907011824701926?RO=glj-51kOIKCIIEn0mXc&s=19",
+     "text": null
+    },
+    {
+     "url": "https://twitter.com/kingofknowwhere/status/2136907011824701926?RO=glj-51kOIKCIIEn0mXc&s=19",
      "text": null
     }
    ]
