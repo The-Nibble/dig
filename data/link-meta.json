@@ -3911,6 +3911,13 @@
   "title": "facebookresearch/faiss",
   "url": "https://github.com/facebookresearch/faiss"
  },
+ "github.com/facebookresearch/stem-fission": {
+  "description": "Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments.",
+  "fetchedAt": "2026-12-29T12:36:47+00:00",
+  "ok": true,
+  "title": "facebookresearch/stem-fission",
+  "url": "https://github.com/facebookresearch/stem-fission"
+ },
  "github.com/fezvrasta/react-resize-aware": {
   "description": "⇲👁 A simple React Hook which allows to listen the resize event of any target element when it changes sizes.",
   "fetchedAt": "2026-08-29T06:18:49+00:00",
