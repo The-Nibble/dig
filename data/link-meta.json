@@ -1143,6 +1143,13 @@
   "url": "https://blog.frontend-almanac.com/v8-garbage-collection",
   "via": "agent"
  },
+ "blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment": {
+  "description": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
+  "fetchedAt": "2026-12-30T11:55:16+00:00",
+  "ok": true,
+  "title": "Unauthorized exfiltration from a testing environment",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+ },
  "blog.google/products-and-platforms/platforms/android/meet-googlebook": {
   "description": "We’re introducing Googlebook, a new category of laptops designed for Gemini Intelligence and perfectly in sync with your Android phone.",
   "fetchedAt": "2026-08-29T05:01:46+00:00",
@@ -4268,6 +4275,13 @@
   "title": "microsoft/BatteryML",
   "url": "https://github.com/microsoft/BatteryML"
  },
+ "github.com/microsoft/freehand": {
+  "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+  "fetchedAt": "2026-12-30T11:55:16+00:00",
+  "ok": true,
+  "title": "microsoft/FreeHand",
+  "url": "https://github.com/microsoft/FreeHand"
+ },
  "github.com/microsoft/geneva": {
   "description": "A prototype tool from Microsoft for generating and visualizing complex story arcs.",
   "error": "HTTPError: HTTP Error 404: Not Found",
@@ -4297,6 +4311,13 @@
   "ok": true,
   "title": "microsoft/ZoomitForMac",
   "url": "https://github.com/microsoft/ZoomitForMac"
+ },
+ "github.com/miteshpant/trickdrill": {
+  "description": "Find out which AI agent would give your keys away. Plants fake keys on laptops, shows which agent took one, whose it is and where it went, and drills agents with real tricks. Optional shield holds an agent back. Mac, Linux, Windows. Source-available.",
+  "fetchedAt": "2026-12-30T11:55:16+00:00",
+  "ok": true,
+  "title": "miteshpant/trickDrill",
+  "url": "https://github.com/miteshpant/trickDrill"
  },
  "github.com/modsetter/surfsense": {
   "description": "Open-source NotebookLM alternative. Research the open web with live data(Reddit, YT, IG, TikTok, Indeed, Google Search, Maps etc) through one platform, API or MCP server. Join our Discord: https://discord.gg/ejRNvftDp9.",
@@ -4949,6 +4970,13 @@
   "ok": true,
   "title": "Glass3D generator",
   "url": "https://glass3d.dev/"
+ },
+ "glibchit.com/": {
+  "description": "For 26 years, any user on most Linux systems could pick the character set su uses for its error messages. Our agents got root while testing how it reported an invalid option in UTF-7. We reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it on December 8, 2026 (CVE-2026-136270).",
+  "fetchedAt": "2026-12-30T11:55:16+00:00",
+  "ok": true,
+  "title": "glib*hit: A 26-year-old glibc bug gives you root without a password",
+  "url": "https://glibchit.com/"
  },
  "go.nasa.gov/4hioclm": {
   "description": "NASA, the Johns Hopkins Applied Physics Laboratory, and partners that created the Parker Solar Probe mission have been awarded the 2024 Robert J. Collier Trophy.",
@@ -8193,6 +8221,13 @@
   "ok": true,
   "title": "It",
   "url": "https://qntm.org/clean"
+ },
+ "qr.arman.wtf/": {
+  "description": "Type a link, get a QR code drawn in marker. It really scans.",
+  "fetchedAt": "2026-12-30T11:55:16+00:00",
+  "ok": true,
+  "title": "Doodle QR",
+  "url": "https://qr.arman.wtf/"
  },
  "qrious.art/": {
   "description": "A tool for creating artistic, AI-generated QR codes with customizable templates for businesses across food, retail, gaming, and real estate industries.",
@@ -13298,6 +13333,13 @@
   "ok": true,
   "title": "🇮🇳 CYBERATTACK: 121 government websites in India’s Rajasthan state were knocked offline for a second day…",
   "url": "https://x.com/BSCNews/status/2136991704536555635?2A=zXOHJvHZ6d0UF7sHZo4&s=19"
+ },
+ "x.com/status/2137977233419735327": {
+  "description": "I don't know about you, but I'm done with software. https://burkeholland.github.io/posts/im-done-with-software/.",
+  "fetchedAt": "2026-12-30T11:55:16+00:00",
+  "ok": true,
+  "title": "I don't know about you, but I'm done with software.…",
+  "url": "https://x.com/burkeholland/status/2137977233419735327?WB=yhwssuSN_pu3geDi9nE&s=19"
  },
  "xda-developers.com/89-million-steam-account-details-leak": {
   "description": "We're still not sure how it even happened.",

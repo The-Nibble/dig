@@ -47,7 +47,7 @@
   },
   "1123407753151516683": {
    "name": "fun-tools",
-   "lastMessageId": "1584838409321447424"
+   "lastMessageId": "1587718968515235951"
   },
   "1128790553123897364": {
    "name": "research-papers",
@@ -55,7 +55,7 @@
   },
   "1147968181152006174": {
    "name": "general",
-   "lastMessageId": "1586042851433910464"
+   "lastMessageId": "1587784040881062072"
   },
   "1166653585237495818": {
    "name": "music-recommendations",
@@ -67,7 +67,7 @@
   },
   "1175798356023463998": {
    "name": "water-cooler",
-   "lastMessageId": "1586924881340268666"
+   "lastMessageId": "1587565260565520606"
   },
   "1175798441201389699": {
    "name": "welcome",
@@ -123,7 +123,7 @@
   },
   "1193261453436788866": {
    "name": "ai-links",
-   "lastMessageId": "1587330233529405581"
+   "lastMessageId": "1587684763408408662"
   },
   "1196900698265239643": {
    "name": "fonts",
@@ -28117,6 +28117,88 @@
    "urls": [
     {
      "url": "https://github.com/facebookresearch/stem-fission",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1587500149511295157",
+   "ch": "1175798356023463998",
+   "ts": "2026-12-29T15:58:49.970000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1587564513161510945",
+   "ch": "1193261453436788866",
+   "ts": "2026-12-29T20:14:35.460000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://github.com/microsoft/FreeHand",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1587565260565520606",
+   "ch": "1175798356023463998",
+   "ts": "2026-12-29T20:17:33.655000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://x.com/burkeholland/status/2137977233419735327?WB=yhwssuSN_pu3geDi9nE&s=19",
+     "text": null
+    },
+    {
+     "url": "https://twitter.com/burkeholland/status/2137977233419735327?WB=yhwssuSN_pu3geDi9nE&s=19",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1587684763408408662",
+   "ch": "1193261453436788866",
+   "ts": "2026-12-30T04:12:25.353000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://github.com/miteshpant/trickDrill",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1587718968515235951",
+   "ch": "1123407753151516683",
+   "ts": "2026-12-30T06:28:20.486000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://qr.arman.wtf/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1587784040881062072",
+   "ch": "1147968181152006174",
+   "ts": "2026-12-30T10:46:54.947000+00:00",
+   "author": "aashutosh",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://glibchit.com/",
      "text": null
     }
    ]
