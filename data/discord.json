@@ -55,7 +55,7 @@
   },
   "1147968181152006174": {
    "name": "general",
-   "lastMessageId": "1587784040881062072"
+   "lastMessageId": "1588118739528982549"
   },
   "1166653585237495818": {
    "name": "music-recommendations",
@@ -83,7 +83,7 @@
   },
   "1178387856612392990": {
    "name": "ai-research",
-   "lastMessageId": "1579840437122891917"
+   "lastMessageId": "1588044357796233379"
   },
   "1178387888828858498": {
    "name": "web-dev",
@@ -107,7 +107,7 @@
   },
   "1183452888517845044": {
    "name": "random",
-   "lastMessageId": "1576940642238726350"
+   "lastMessageId": "1588122999306068128"
   },
   "1188412135823396951": {
    "name": "leet-code",
@@ -28199,6 +28199,77 @@
    "urls": [
     {
      "url": "https://glibchit.com/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1588044357796233379",
+   "ch": "1178387856612392990",
+   "ts": "2026-12-31T04:01:19.336000+00:00",
+   "author": "_m_a_d_a_r_a.",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1588112263829528579",
+   "ch": "1147968181152006174",
+   "ts": "2026-12-31T08:31:09.396000+00:00",
+   "author": "_m_a_d_a_r_a.",
+   "said": "<@&1539302155469725776> **The Token Times · Daily** · Wednesday, December 30, 2026 The last 24 hours in AI, ML and tech. 1. [Google confirms Gemini model code theft](< · A credential-linked breach copied code from two available models; labs need to review access to model artifacts. 2. [ConfusedTCP r",
+   "urls": [
+    {
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "text": null
+    },
+    {
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+     "text": null
+    },
+    {
+     "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+     "text": null
+    },
+    {
+     "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+     "text": null
+    },
+    {
+     "url": "https://news.ycombinator.com/item?id=51104266",
+     "text": null
+    },
+    {
+     "url": "https://news.ycombinator.com/item?id=51108296",
+     "text": null
+    },
+    {
+     "url": "https://www.thencee.com/blog/introducing-handoffs",
+     "text": null
+    },
+    {
+     "url": "https://befailproof.ai/thetokentimes/daily/2026-12-30/view/",
+     "text": null
+    },
+    {
+     "url": "https://befailproof.ai/thetokentimes/",
+     "text": null
+    }
+   ]
+  },
+  {
+   "id": "1588122999306068128",
+   "ch": "1183452888517845044",
+   "ts": "2026-12-31T09:13:48.933000+00:00",
+   "author": "_m_a_d_a_r_a.",
+   "said": "",
+   "urls": [
+    {
+     "url": "https://sabi.com/blog/nimbus-1",
      "text": null
     }
    ]

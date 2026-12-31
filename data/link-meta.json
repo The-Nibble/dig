@@ -894,6 +894,20 @@
   "url": "https://www.beatcode.dev/",
   "via": "agent"
  },
+ "befailproof.ai/thetokentimes": {
+  "description": "The Token Times is a monthly broadsheet on what the AI industry actually did — models, money, launches, and the models that got retired. Read every edition online, free, or download the print PDF. Published by failproof ai.",
+  "fetchedAt": "2026-12-31T12:22:22+00:00",
+  "ok": true,
+  "title": "the token times · a monthly newspaper on the ai industry",
+  "url": "https://befailproof.ai/thetokentimes/"
+ },
+ "befailproof.ai/thetokentimes/daily/2026-12-30/view": {
+  "description": "The trust layer for autonomous agents. every run traced, every mistake learned, every fix tested on your real traffic, across claude code, codex, cursor, copilot and more.",
+  "fetchedAt": "2026-12-31T12:22:22+00:00",
+  "ok": true,
+  "title": "Failproof AI - agents you can leave alone",
+  "url": "https://befailproof.ai/thetokentimes/daily/2026-12-30/view/"
+ },
  "beforesunset.ai/": {
   "description": "Turn your ideas, goals, and intentions into clear action lists —powered by AI. Less thinking, more doing.",
   "fetchedAt": "2026-08-29T05:01:46+00:00",
@@ -7126,6 +7140,20 @@
   "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
   "url": "https://news.ycombinator.com/item?id=50522980"
  },
+ "news.ycombinator.com/item?id=51104266": {
+  "description": "Neural text to speech for small chips. Type a sentence and hear Kanti Tiny say it in your browser: 254 KB, engine included, free under Apache-2.0.",
+  "fetchedAt": "2026-12-31T12:22:22+00:00",
+  "ok": true,
+  "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+  "url": "https://news.ycombinator.com/item?id=51104266"
+ },
+ "news.ycombinator.com/item?id=51108296": {
+  "description": "Open-source AI gateway for coding agents, apps and teams. See, govern and optimize every AI token your organization sends through it. Host it yourself. - Ixway-Labs/ixway.",
+  "fetchedAt": "2026-12-31T12:22:22+00:00",
+  "ok": true,
+  "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+  "url": "https://news.ycombinator.com/item?id=51108296"
+ },
  "news.zksecurity.xyz/": {
   "description": "Dense cryptography & zero-knowledge news.",
   "fetchedAt": "2026-08-29T05:01:46+00:00",
@@ -7321,6 +7349,12 @@
   "ok": true,
   "title": "xlsxtable",
   "url": "https://www.npmjs.com/package/xlsxtable"
+ },
+ "nsa.gov/press-room/press-releases-statements/press-release-view/article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography": {
+  "error": "FetchError: HTTP 403 from https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+  "fetchedAt": "2026-12-31T12:22:22+00:00",
+  "ok": false,
+  "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
  },
  "nullprogram.com/blog/2024/11/10": {
   "description": null,
@@ -7666,6 +7700,13 @@
   "ok": true,
   "title": "Using Cloudflare on your website could be blocking RSS users",
   "url": "https://openrss.org/blog/using-cloudflare-on-your-website-could-be-blocking-rss-users"
+ },
+ "openwall.com/lists/oss-security/2026/12/29/9": {
+  "description": null,
+  "fetchedAt": "2026-12-31T12:22:22+00:00",
+  "ok": true,
+  "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
  },
  "opuswitch.bread.build/": {
   "description": "Say what you use Opus 5.5 for and the effort level you run. See what switching to Fable 5.2 gets you.",
@@ -8758,6 +8799,13 @@
   "ok": true,
   "title": "SaaS Pricing Explorer - Find the right pricing model",
   "url": "https://saaspricingexplorer.hyperline.co/"
+ },
+ "sabi.com/blog/nimbus-1": {
+  "description": "Nimbus-1, our first sensor ASIC, designed from the ground up for non-contact EEG: lab-grade SNR through hair, without gel, shaving, or scalp contact.",
+  "fetchedAt": "2026-12-31T12:22:22+00:00",
+  "ok": true,
+  "title": "Sabi’s Nimbus-1 Chip",
+  "url": "https://sabi.com/blog/nimbus-1"
  },
  "sadservers.com/advent2026": {
   "description": "Linux Troubleshooting Labs Interview DevOps SRE.",
@@ -9980,6 +10028,13 @@
   "title": "Emmett Shear Becomes Interim OpenAI CEO as Altman Talks Break Down",
   "url": "https://www.theinformation.com/articles/breaking-sam-altman-will-not-return-as-ceo-of-openai"
  },
+ "thencee.com/blog/introducing-handoffs": {
+  "description": "Carrying the decisions, memories, and reasoning from AI sessions across teammates and agents without re-explaining everything.",
+  "fetchedAt": "2026-12-31T12:22:22+00:00",
+  "ok": true,
+  "title": "Introducing Thencee Handoffs: carry session context across teammates and agents",
+  "url": "https://www.thencee.com/blog/introducing-handoffs"
+ },
  "thenewstack.io/how-microsoft-edge-is-replacing-react-with-web-components": {
   "description": "Microsoft's Edge browser team is on a mission to swap out React UI components with native web platform components. We speak to the team lead.",
   "fetchedAt": "2026-08-29T05:01:46+00:00",
@@ -10084,6 +10139,13 @@
   "ok": true,
   "title": "OpenAI’s Windsurf deal is off — and Windsurf’s CEO is going to Google",
   "url": "https://www.theverge.com/openai/705999/google-windsurf-ceo-openai"
+ },
+ "theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers": {
+  "description": "Tech CEOs are likely to be a regular feature in Washington.",
+  "fetchedAt": "2026-12-31T12:22:22+00:00",
+  "ok": true,
+  "title": "A guide to Congress’ big plans for Big Tech",
+  "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
  },
  "thinkingmachines.ai/blog/defeating-nondeterminism-in-llm-inference": {
   "description": "Connectionism: Research Blog by Thinking Machines Lab.",
@@ -10540,6 +10602,13 @@
   "ok": true,
   "title": "10 Types of Odd Friendships You're Probably Part Of",
   "url": "https://waitbutwhy.com/2014/12/10-types-odd-friendships-youre-probably-part.html"
+ },
+ "wakefield.co/research/glibc-local-privilege-escalation": {
+  "description": "Any user on most Linux systems could pick the character set su uses for errors. It led to root (CVE-2026-136270). glibc fixed it on December 8, 2026.",
+  "fetchedAt": "2026-12-31T12:22:22+00:00",
+  "ok": true,
+  "title": "glibc local root bug, CVE-2026-136270 · Wakefield",
+  "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
  },
  "walles.ai/": {
   "description": "Your GPT-4 AI assistant ChatGPT Plugin. Answers complex questions.Comprehend long texts. Usable everywhere. Supports exporting to Notion. 🔥 Walles.AI as your co-pilot and can answer any complex questions in the sidebar. It can also help you write articles, read articles, summarize YouTube videos, and enhance Google search engines. Available on all websites.",
