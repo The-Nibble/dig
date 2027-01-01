@@ -7374,7 +7374,7 @@
  },
  "nytimes.com/2024/03/07/us/voyager-1-nasa-mission.html?smid=url-share&unlocked_article_code=1.a00.l46B.BEaTxh3R8783": {
   "error": "FetchError: HTTP 403 from https://www.nytimes.com/2024/03/07/us/voyager-1-nasa-mission.html?smid=url-share&unlocked_article_code=1.a00.l46B.BEaTxh3R8783",
-  "fetchedAt": "2026-12-01T22:41:05+00:00",
+  "fetchedAt": "2027-01-01T12:51:58+00:00",
   "ok": false,
   "url": "https://www.nytimes.com/2024/03/07/us/voyager-1-nasa-mission.html?smid=url-share&unlocked_article_code=1.a00.l46B.BEaTxh3R8783"
  },
@@ -13409,6 +13409,13 @@
   "ok": true,
   "title": "I don't know about you, but I'm done with software.…",
   "url": "https://x.com/burkeholland/status/2137977233419735327?WB=yhwssuSN_pu3geDi9nE&s=19"
+ },
+ "x.com/status/2138834597135646747": {
+  "description": "2027 is a prime number, our first in 10 years. It's the first safe prime in 120 years, and the start of the only twin prime pair (2027 & 2029) we'll see until 2081. This must mean something.",
+  "fetchedAt": "2027-01-01T12:51:58+00:00",
+  "ok": true,
+  "title": "2027 is a prime number, our first in 10 years. It's the first safe prime in 120 years, and the start of the…",
+  "url": "https://x.com/bryan_johnson/status/2138834597135646747?AN=Je_60PYyecEi4jmTtrE&s=19"
  },
  "xda-developers.com/89-million-steam-account-details-leak": {
   "description": "We're still not sure how it even happened.",
